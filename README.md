@@ -18,13 +18,6 @@ This project was developed as a Frontend Development Internship Task for She Can
 - Glassmorphism Navbar
 
 ---
-
-## 📸 Preview
-
-<img width="100%" alt="NGO Website Preview" src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?q=80&w=1200&auto=format&fit=crop">
-
----
-
 ## 🛠️ Technologies Used
 
 - HTML5
